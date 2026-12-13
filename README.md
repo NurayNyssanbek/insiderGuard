@@ -25,7 +25,7 @@ The CERT data is licensed and is **never committed**. Download `r5.2.tar.bz2` an
 
 * **Google Colab (recommended, the logs are large):** open `notebooks/colab_run.ipynb` and run it top to bottom.
   Download the results zip and unpack it into the repository (`outputs/r5.2/`, `data/features/`).
-* **Locally:** extract into `data/raw/r5.2/` (with `answers/` inside), then:
+* **Locally:** `pip install -e ".[ml]"`, extract into `data/raw/r5.2/` (with `answers/` inside), then:
 
 ```bash
 insiderguard build         # raw logs -> labelled user-day features (data/features/userday_r5.2.parquet)
@@ -69,6 +69,13 @@ src/insiderguard/
 tests/              unit, leakage, pipeline and API tests on synthetic data
 notebooks/          Colab runner for the full CERT r5.2 experiment
 ```
+
+## Hosted demo (Vercel)
+
+`app.py` exposes the console on the bundled **synthetic** run in `demo_bundle/` (regenerate it with
+`insiderguard demo-data` + `run` and copy `outputs/demo` and the demo features there). Vercel picks it up via
+`[tool.vercel] entrypoint = "app:app"`. Only the web dependencies are installed, so the bundle stays small;
+verdicts go to `/tmp` and reset on restart. Never deploy real CERT data: its license forbids redistribution.
 
 ## API
 

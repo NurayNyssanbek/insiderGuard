@@ -7,6 +7,7 @@ Pre-defense 2: the same methods will query PostgreSQL; the API and templates sta
 from __future__ import annotations
 
 import json
+import os
 import threading
 from datetime import UTC, datetime
 from functools import cached_property
@@ -69,7 +70,9 @@ class Repository:
     # ---- verdicts -------------------------------------------------------
     @property
     def _verdict_path(self) -> Path:
-        return self.out_dir / "verdicts.json"
+        # On read-only hosts (e.g. Vercel) set INSIDERGUARD_VERDICTS=/tmp/verdicts.json
+        override = os.environ.get("INSIDERGUARD_VERDICTS")
+        return Path(override) if override else self.out_dir / "verdicts.json"
 
     def verdicts(self) -> dict[str, dict]:
         p = self._verdict_path

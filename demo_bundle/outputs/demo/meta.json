@@ -1,0 +1,64 @@
+{
+  "dataset": "demo",
+  "created": "2026-12-13T20:24:52+00:00",
+  "user_days": 17912,
+  "users": 120,
+  "days": 200,
+  "malicious_user_days": 13,
+  "split": {
+    "val_start": "2010-05-04",
+    "test_start": "2010-06-13"
+  },
+  "split_summary": {
+    "train": {
+      "first_day": "2010-01-04T00:00:00.000",
+      "last_day": "2010-05-03T00:00:00.000",
+      "days": 120,
+      "user_days": 10723,
+      "malicious": 0,
+      "rate": 0.0
+    },
+    "val": {
+      "first_day": "2010-05-04T00:00:00.000",
+      "last_day": "2010-06-12T00:00:00.000",
+      "days": 40,
+      "user_days": 3595,
+      "malicious": 4,
+      "rate": 0.00111
+    },
+    "test": {
+      "first_day": "2010-06-13T00:00:00.000",
+      "last_day": "2010-07-22T00:00:00.000",
+      "days": 40,
+      "user_days": 3594,
+      "malicious": 9,
+      "rate": 0.0025
+    }
+  },
+  "cold_start_share": 0.04689593568557392,
+  "k_main": 10,
+  "seed": 42,
+  "n_seeds": 5,
+  "first_day": "2010-01-04",
+  "k_export": 20,
+  "hybrid_weight": 0.5,
+  "hybrid_components": [
+    "personal_stat",
+    "profile_if"
+  ],
+  "detectors": {
+    "rules": "Rule baseline",
+    "global_stat": "Global statistical",
+    "personal_stat": "Personal statistical",
+    "global_if": "Global Isolation Forest",
+    "lof": "LOF",
+    "profile_if": "IF + profile",
+    "hybrid": "Hybrid (ours)"
+  },
+  "features_path": "demo_bundle/features/userday_demo.parquet",
+  "day_range": null,
+  "test_day_range": [
+    161,
+    200
+  ]
+}

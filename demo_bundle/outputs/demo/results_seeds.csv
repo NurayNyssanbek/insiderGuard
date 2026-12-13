@@ -1,0 +1,32 @@
+model,key,seed,recall,AP
+Rule baseline,rules,42,1.0,0.7110575983040557
+Global statistical,global_stat,42,1.0,0.9888888888888889
+Personal statistical,personal_stat,42,1.0,0.03678768004415198
+Global Isolation Forest,global_if,42,1.0,0.6833698327815976
+LOF,lof,42,1.0,0.8654952300785635
+IF + profile,profile_if,42,1.0,0.2652877724911623
+Hybrid (ours),hybrid,42,1.0,0.0840724582051128
+Rule baseline,rules,1,1.0,0.7110575983040557
+Global statistical,global_stat,1,1.0,0.9888888888888889
+Personal statistical,personal_stat,1,1.0,0.03678768004415198
+Global Isolation Forest,global_if,1,1.0,0.7698327359617683
+IF + profile,profile_if,1,1.0,0.27542410965060105
+Hybrid (ours),hybrid,1,1.0,0.08303089468580654
+Rule baseline,rules,2,1.0,0.7110575983040557
+Global statistical,global_stat,2,1.0,0.9888888888888889
+Personal statistical,personal_stat,2,1.0,0.03678768004415198
+Global Isolation Forest,global_if,2,1.0,0.7854131054131055
+IF + profile,profile_if,2,1.0,0.3138151345880814
+Hybrid (ours),hybrid,2,1.0,0.08630032410680757
+Rule baseline,rules,3,1.0,0.7110575983040557
+Global statistical,global_stat,3,1.0,0.9888888888888889
+Personal statistical,personal_stat,3,1.0,0.03678768004415198
+Global Isolation Forest,global_if,3,1.0,0.6851765114060195
+IF + profile,profile_if,3,0.8888888888888888,0.29659452231791983
+Hybrid (ours),hybrid,3,1.0,0.08106029618121256
+Rule baseline,rules,4,1.0,0.7110575983040557
+Global statistical,global_stat,4,1.0,0.9888888888888889
+Personal statistical,personal_stat,4,1.0,0.03678768004415198
+Global Isolation Forest,global_if,4,1.0,0.7820512820512822
+IF + profile,profile_if,4,1.0,0.2731578010196431
+Hybrid (ours),hybrid,4,1.0,0.07972391663673553
